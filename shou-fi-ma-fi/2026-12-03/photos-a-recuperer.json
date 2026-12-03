@@ -1,0 +1,33 @@
+{
+  "edition": "2026-12-03",
+  "sons": [
+    {
+      "nom": "voix-60s-1-sommaire-semaine.mp3",
+      "url": "https://elevenlabsusercontent.com/database/workspace/09d289cd10274f25ad7afd7288008bea/content_generation/6e1MaOBJF97h0QgpdpNn/u1WjMe1bzk2qc5WcL2Qu/content.mp3?Expires=1796274000&KeyName=assets-cdn-key-1&Signature=CvOKNA4GZzj-q0mxqHqgBbstFcI="
+    }
+  ],
+  "photos": [
+    {
+      "cle": "pianist-nada-grange-fleuret-paris-2026-12-08",
+      "credit": "Visuel : Pianist Nada",
+      "urls": [
+        "https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/ogkoswoj6a0z3sa4xenj.jpg?_a=BAAAEvGY",
+        "https://pianistnada.com/wp-content/uploads/2021/09/Nada-purple-683x1024-1.jpg"
+      ]
+    },
+    {
+      "cle": "hiba-tawaji-ibrahim-maalouf-yerres-2026-12-09",
+      "credit": "Visuel : tournée « À la française » · concerts.paris",
+      "urls": [
+        "https://media.concerts.paris/v2/events/ef41e369ffd2bdf8ce9e474f430a9bd4.jpg?v=66b13423"
+      ]
+    },
+    {
+      "cle": "concert-et-beaute-bassam-challita-tour-eiffel-2026-12-11",
+      "credit": "Visuel : commNprod International · Weezevent",
+      "urls": [
+        "https://static.weezevent.com/ticket/images/O160262/1f7e8a84-a188-4e34-ab05-97ee944eba40.jpeg"
+      ]
+    }
+  ]
+}
