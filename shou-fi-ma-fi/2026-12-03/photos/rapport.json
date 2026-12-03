@@ -1,0 +1,37 @@
+[
+  {
+    "son": "voix-60s-1-sommaire-semaine.mp3",
+    "ok": true,
+    "octets": 514958
+  },
+  {
+    "cle": "pianist-nada-grange-fleuret-paris-2026-12-08",
+    "ok": true,
+    "source": "https://pianistnada.com/wp-content/uploads/2021/09/Nada-purple-683x1024-1.jpg",
+    "taille": [
+      683,
+      1024
+    ],
+    "credit": "Visuel : Pianist Nada"
+  },
+  {
+    "cle": "hiba-tawaji-ibrahim-maalouf-yerres-2026-12-09",
+    "ok": true,
+    "source": "https://media.concerts.paris/v2/events/ef41e369ffd2bdf8ce9e474f430a9bd4.jpg?v=66b13423",
+    "taille": [
+      1400,
+      1750
+    ],
+    "credit": "Visuel : tournée « À la française » · concerts.paris"
+  },
+  {
+    "cle": "concert-et-beaute-bassam-challita-tour-eiffel-2026-12-11",
+    "ok": true,
+    "source": "https://static.weezevent.com/ticket/images/O160262/1f7e8a84-a188-4e34-ab05-97ee944eba40.jpeg",
+    "taille": [
+      1600,
+      899
+    ],
+    "credit": "Visuel : commNprod International · Weezevent"
+  }
+]
