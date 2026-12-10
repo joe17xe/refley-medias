@@ -1,0 +1,22 @@
+{
+  "edition": "2026-12-10",
+  "sons": [
+    {
+      "nom": "voix-1-sommaire-weekend.mp3",
+      "url": "https://elevenlabsusercontent.com/database/workspace/09d289cd10274f25ad7afd7288008bea/content_generation/YSsj74oRo3twEfRt99r4/uYfCR99A65nddzh7rmFN/content.mp3?Expires=1796878800&KeyName=assets-cdn-key-1&Signature=Rbf8I8MOjPa5gmWH4_lSkhuu1M4="
+    },
+    {
+      "nom": "voix-2-semaine-expos.mp3",
+      "url": "https://elevenlabsusercontent.com/database/workspace/09d289cd10274f25ad7afd7288008bea/content_generation/3KhpvXIQDTdcF7p8F6pR/jifvSlafFzi8rW3fPpTh/content.mp3?Expires=1796878800&KeyName=assets-cdn-key-1&Signature=yYiQvidr31RVM4IrakjeRPI218I="
+    },
+    {
+      "nom": "voix-3-nabad.mp3",
+      "url": "https://elevenlabsusercontent.com/database/workspace/09d289cd10274f25ad7afd7288008bea/content_generation/RhCjia1dnBQAeBRL9xig/i5c1caSazjz5ylD6lufF/content.mp3?Expires=1796878800&KeyName=assets-cdn-key-1&Signature=teRufrfowTBCqhuzTCD_utKBYmQ="
+    },
+    {
+      "nom": "voix-4-nouvel-an.mp3",
+      "url": "https://elevenlabsusercontent.com/database/workspace/09d289cd10274f25ad7afd7288008bea/content_generation/XDsm6psLN4InNzqDm8or/x55T7JhGSAbaS9JMXQn3/content.mp3?Expires=1796878800&KeyName=assets-cdn-key-1&Signature=NseuFeWIcy75QcTJXua3X0RIepM="
+    }
+  ],
+  "photos": []
+}
