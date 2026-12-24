@@ -103,13 +103,7 @@
   },
   {
     "cle": "hiba-tawaji-ibrahim-maalouf-saint-cyr-2026-11-21",
-    "ok": true,
-    "source": "https://www.saintcyr78.fr/wp-content/uploads/2026/06/affiche-indiv-6-scaled.jpg",
-    "taille": [
-      1600,
-      2263
-    ],
-    "credit": "Affiche : Ville de Saint-Cyr-l'École"
+    "ok": false
   },
   {
     "cle": "ghassan-yammine-gaveau-2026-11-22",
