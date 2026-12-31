@@ -14,10 +14,10 @@
   {
     "cle": "rim-murr-theatre-tour-eiffel-2026-11-12",
     "ok": true,
-    "source": "https://75.agendaculturel.fr/media/ecKokPUZdmDjOE2ov69VJw/storage/2026/6adb9b19b12f1.webp/fit=cover,w=1080,h=1350,f=auto,g=auto",
+    "source": "https://www.fnacspectacles.com/obj/mam/france/c9/fd/rim-murr-en-concert-tickets_614117_4645995_222x222.jpg",
     "taille": [
-      1080,
-      1350
+      222,
+      222
     ],
     "credit": "Photo : Agenda culturel"
   },
@@ -103,13 +103,7 @@
   },
   {
     "cle": "hiba-tawaji-ibrahim-maalouf-saint-cyr-2026-11-21",
-    "ok": true,
-    "source": "https://www.saintcyr78.fr/wp-content/uploads/2026/06/affiche-indiv-6-scaled.jpg",
-    "taille": [
-      1600,
-      2263
-    ],
-    "credit": "Affiche : Ville de Saint-Cyr-l'École"
+    "ok": false
   },
   {
     "cle": "ghassan-yammine-gaveau-2026-11-22",
